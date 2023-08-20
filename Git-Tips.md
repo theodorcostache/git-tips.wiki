@@ -22,7 +22,7 @@ $ git config --global alias.st status
 ### Printing the log
 
 ```bash
-$ git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(cyan)<%an>%Creset' --abbrev-commit –date=relative --decorate --all"
+$ git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(cyan)<%an>%Creset' --abbrev-commit --relative-date --decorate --all"
 ```
 
 ### Display all aliases
